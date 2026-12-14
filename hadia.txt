@@ -1,0 +1,3 @@
+My name is Hadia.
+I am learning Git and Github
+This is my fist repository.
